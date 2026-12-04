@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">InterviewTest</string>
+    <string name="app_name">Betsson Live Odds</string>
+    <string name="action_update_odds">Update Odds</string>
+    <string name="sell_in_format">Sell In: %1$d</string>
+    <string name="odds_format">Odds: %1$d</string>
+    <string name="bet_image_content_description">Bet thumbnail for %1$s</string>
 </resources>
